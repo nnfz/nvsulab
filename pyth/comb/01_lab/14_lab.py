@@ -21,4 +21,4 @@ if len(evens) + len(odds) >= 4:
                             result.add(int(s))
 for n in sorted(result):
     print(n)
-print(len(result))
+print("count: ", len(result))

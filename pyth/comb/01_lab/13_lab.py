@@ -22,4 +22,4 @@ for p in set(permutations(letters)):
         unique.add(s)
 for w in sorted(unique):
     print(w)
-print(len(unique))
+print("count: ", len(unique))

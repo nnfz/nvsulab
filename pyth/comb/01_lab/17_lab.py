@@ -1,7 +1,7 @@
 from itertools import permutations
 
-num1 = input().strip()
-num2 = input().strip()
+num1 = input("fir: ").strip()
+num2 = input("sec: ").strip()
 target_parity = int(num2) % 2
 digits = [d for d in num1 if d.isdigit() and int(d) % 2 == target_parity]
 result = set()
@@ -12,4 +12,4 @@ if len(digits) >= 4:
             result.add(int(s))
 for n in sorted(result):
     print(n)
-print(len(result))
+print("res: ", len(result))

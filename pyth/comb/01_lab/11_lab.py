@@ -6,4 +6,4 @@ for n in range(1000, 10000):
     if all(d not in digits for d in s):
         print(n)
         count += 1
-print(count)
+print("count: ", count)

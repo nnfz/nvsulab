@@ -1,7 +1,7 @@
 from itertools import permutations
 
-a = input()
-b = input()
+a = input("fir: ")
+b = input("sec: ")
 digits_a = list(a)
 digits_b = list(b)
 result = set()
@@ -13,4 +13,4 @@ for da in set(permutations(digits_a, 2)):
                 result.add(int(num))
 for n in sorted(result):
     print(n)
-print(len(result))
+print("res: ", len(result))

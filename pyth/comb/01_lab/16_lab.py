@@ -13,4 +13,4 @@ for d_len in range(0, len(digits) + 1):
                 result.add(word)
 for w in sorted(result):
     print(w)
-print(len(result))
+print("res: ", len(result))
