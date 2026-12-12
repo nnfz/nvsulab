@@ -1,4 +1,5 @@
 from itertools import permutations
+
 num = input().strip()
 digits = [int(d) for d in num if d.isdigit()]
 evens = [d for d in digits if d % 2 == 0]
@@ -11,8 +12,12 @@ if len(evens) + len(odds) >= 4:
             for pe in set(permutations(evens, e_len)):
                 for po in set(permutations(odds, o_len)):
                     for comb in set(permutations(pe + po)):
-                        s = ''.join(map(str, comb))
-                        if s[0] != '0' and all(int(s[i]) % 2 == 0 for i in range(e_len)) and all(int(s[i]) % 2 == 1 for i in range(e_len, 4)):
+                        s = "".join(map(str, comb))
+                        if (
+                            s[0] != "0"
+                            and all(int(s[i]) % 2 == 0 for i in range(e_len))
+                            and all(int(s[i]) % 2 == 1 for i in range(e_len, 4))
+                        ):
                             result.add(int(s))
 for n in sorted(result):
     print(n)

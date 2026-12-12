@@ -1,4 +1,5 @@
 from itertools import permutations
+
 a = input()
 b = input()
 digits_a = list(a)
@@ -7,8 +8,8 @@ result = set()
 for da in set(permutations(digits_a, 2)):
     for db in set(permutations(digits_b, 2)):
         for comb in set(permutations(da + db)):
-            num = ''.join(comb)
-            if num[0] != '0':
+            num = "".join(comb)
+            if num[0] != "0":
                 result.add(int(num))
 for n in sorted(result):
     print(n)
